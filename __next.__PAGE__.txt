@@ -1,0 +1,64 @@
+1:"$Sreact.fragment"
+3:"/_next/static/chunks/16z3v1qln0pst.js"
+4:"/_next/static/chunks/3xtt0g6xccfih.js"
+5:"/_next/static/chunks/347-si9izd6sg.js"
+6:I[39756,["$3","$4","$5"],"default"]
+7:I[37457,["$3","$4","$5"],"default"]
+8:I[77855,["$3","$4","$5"],"Toaster"]
+c:I[47257,["$3","$4","$5"],"ClientPageRoot"]
+d:"/_next/static/chunks/1uiray542ek2s.js"
+e:"/_next/static/chunks/16nu7d89wzu8k.js"
+f:I[52683,["$3","$4","$5","$d","$e"],"default"]
+12:I[97367,["$3","$4","$5"],"OutletBoundary"]
+13:"$Sreact.suspense"
+16:"ViewportBoundary"
+17:I[97367,["$3","$4","$5"],"$16"]
+18:"MetadataBoundary"
+19:I[97367,["$3","$4","$5"],"$18"]
+:HL["/_next/static/chunks/361w87mea3yxc.css","style"]
+:HL["/_next/static/chunks/1rnfo16u3zp1a.css","style"]
+2:T471,{"@context":"https://schema.org","@type":"SoftwareApplication","name":"G-Code Lab","applicationCategory":"EducationalApplication","operatingSystem":"Any (web browser)","browserRequirements":"Requires a WebGL-capable browser","description":"Free, browser-based 3-axis CNC milling simulator with real-time 3D machining, G/M-code animation, DRO control bar, feeds & speeds calculator, tool library, and 26 example programs.","url":"https://cnc.tanukihitokiri.ru","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"featureList":["High-fidelity 3D gantry VMC with real material removal","Real-time G-code animation with current-line tracking","DRO control bar with spindle, feed, and tool status","Run / Dry Run / Machine Lock simulation modes","Feed & speeds calculator with MRR and power estimates","8-tool library (end mills, drills, ball nose, chamfer, face mill)","8-material library with recommended cutting parameters","26 ready-to-run example G-code programs","65-code G/M/T/F/S/Z reference","Save, load, export, and import programs locally"],"author":{"@type":"Person","name":"Олег","url":"https://tanukihitokiri.ru"}}a:X
+b:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$Lc",null,{"Component":"$f","serverProvidedParams":{"searchParams":{},"params":{},"promises":["$@10","$@11"]}}],[["$","script","script-0",{"src":"/_next/static/chunks/1uiray542ek2s.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/16nu7d89wzu8k.js","async":true}]],["$","$L12",null,{"children":["$","$13",null,{"name":"Next.MetadataOutlet","children":"$@14"}]}]]}],"p":"$@15","v":null,"s":"$a"}}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/361w87mea3yxc.css","precedence":"next"}],["$","link","1",{"rel":"stylesheet","href":"/_next/static/chunks/1rnfo16u3zp1a.css","precedence":"next"}],["$","script","script-0",{"src":"/_next/static/chunks/16z3v1qln0pst.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/3xtt0g6xccfih.js","async":true}],["$","script","script-2",{"src":"/_next/static/chunks/347-si9izd6sg.js","async":true}]],["$","html",null,{"lang":"ru","suppressHydrationWarning":true,"children":[["$","head",null,{"children":["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$2"}}]}],["$","body",null,{"className":"T19VSG_variable _8Li5zG_variable antialiased bg-background text-foreground","children":[["$","$L6",null,{"parallelRouterKey":"children","template":["$","$L7",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}],["$","$L8",null,{}]]}]]}]]}],"p":"$@9","v":null,"s":"$a"},"c":"$Qb"},"h":{"r":["$","$1","h",{"children":[null,["$","$L17",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L19",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$13",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"G-Code Lab — симулятор стойки Fanuc: 3D-фрезеровка по G-коду"}],["$","meta","1",{"name":"description","content":"Симулятор 3-осевой фрезеровки в браузере: снятие материала в 3D в реальном времени, стойка Fanuc Oi с DRO, справочник 94 G/M-кодов, привязка датчиком Renishaw OMP60, смена инструмента M06 с магазином, автогенерация управляющей программы из STL/STEP. Всё считается на клиенте, без установки."}],["$","meta","2",{"name":"application-name","content":"G-Code Lab"}],"$L1a","$L1b","$L1c","$L1d","$L1e","$L1f","$L20","$L21","$L22","$L23","$L24","$L25","$L26","$L27","$L28","$L29","$L2a","$L2b","$L2c","$L2d","$L2e","$L2f","$L30","$L31","$L32","$L33","$L34","$L35","$L36","$L37"]}]}],null]}],"$L38"]}],"p":"$@39","v":null,"s":"$a"}},"a":"$@3a","u":"$@3b","b":"4-_eUqSzk2mRzCBd6eLwa"}
+3c:I[27201,["$3","$4","$5"],"IconMark"]
+10:{}
+11:"$b:0:1:d:r:props:children:0:props:serverProvidedParams:params"
+14:null
+1a:["$","link","3",{"rel":"author","href":"https://tanukihitokiri.ru"}]
+1b:["$","meta","4",{"name":"author","content":"Олег"}]
+1c:["$","link","5",{"rel":"manifest","href":"https://cnc.tanukihitokiri.ru/site.webmanifest"}]
+1d:["$","meta","6",{"name":"keywords","content":"CNC simulator,CNC simulator online,G-code simulator,G-code,M-code,CNC milling,CNC milling simulator,3D machining,Fanuc,CNC programming,G-code visualizer,react-three-fiber,Three.js,manufacturing simulation,CAD CAM,learn CNC"}]
+1e:["$","meta","7",{"name":"creator","content":"Олег / tanukihitokiri"}]
+1f:["$","meta","8",{"name":"publisher","content":"G-Code Lab"}]
+20:["$","meta","9",{"name":"robots","content":"index, follow"}]
+21:["$","meta","10",{"name":"googlebot","content":"index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"}]
+22:["$","meta","11",{"name":"category","content":"education"}]
+23:["$","link","12",{"rel":"canonical","href":"https://cnc.tanukihitokiri.ru/"}]
+24:["$","meta","13",{"name":"google-site-verification","content":"NE4MzR6NIdQYAoPS52dBxjRxvB8TWUTt4aGM2Uachik"}]
+25:["$","meta","14",{"name":"google-site-verification","content":"2h0hS6xG91EuQjYI1FZAHqQHxFmu7l70BmcSz62ZLmc"}]
+26:["$","meta","15",{"property":"og:title","content":"G-Code Lab — симулятор стойки Fanuc: 3D-фрезеровка по G-коду"}]
+27:["$","meta","16",{"property":"og:description","content":"Снятие материала в 3D в реальном времени, стойка Fanuc Oi, справочник кодов, привязка датчиком Renishaw, смена инструмента с магазином, импорт STL/STEP и автогенерация программы. Без установки."}]
+28:["$","meta","17",{"property":"og:url","content":"https://cnc.tanukihitokiri.ru/"}]
+29:["$","meta","18",{"property":"og:site_name","content":"G-Code Lab"}]
+2a:["$","meta","19",{"property":"og:locale","content":"ru_RU"}]
+2b:["$","meta","20",{"property":"og:image","content":"https://cnc.tanukihitokiri.ru/og-image.svg"}]
+2c:["$","meta","21",{"property":"og:image:width","content":"1280"}]
+2d:["$","meta","22",{"property":"og:image:height","content":"640"}]
+2e:["$","meta","23",{"property":"og:image:alt","content":"G-Code Lab — симулятор стойки Fanuc"}]
+2f:["$","meta","24",{"property":"og:type","content":"website"}]
+30:["$","meta","25",{"name":"twitter:card","content":"summary_large_image"}]
+31:["$","meta","26",{"name":"twitter:title","content":"G-Code Lab — симулятор стойки Fanuc: 3D-фрезеровка по G-коду"}]
+32:["$","meta","27",{"name":"twitter:description","content":"3D-симулятор фрезеровки по G-коду со стойкой Fanuc Oi — прямо в браузере."}]
+33:["$","meta","28",{"name":"twitter:image","content":"https://cnc.tanukihitokiri.ru/og-image.svg"}]
+34:["$","link","29",{"rel":"shortcut icon","href":"https://cnc.tanukihitokiri.ru/favicon.svg"}]
+35:["$","link","30",{"rel":"icon","href":"https://cnc.tanukihitokiri.ru/favicon.svg","type":"image/svg+xml"}]
+36:["$","link","31",{"rel":"apple-touch-icon","href":"https://cnc.tanukihitokiri.ru/favicon.svg"}]
+37:["$","$L3c","32",{}]
+38:["$","meta",null,{"name":"next-size-adjust","content":""}]
+a:300
+3b:true
+a:C
+3a:0
+9:"$undefined"
+39:"$undefined"
+15:"$undefined"
